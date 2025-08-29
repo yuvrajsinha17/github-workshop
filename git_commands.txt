@@ -1,0 +1,16 @@
+1018  git status
+ 1019  ls
+ 1020  where .DS_Store
+ 1021  claer
+ 1022  clear
+ 1023  cls
+ 1024  clera
+ 1025  clear
+ 1026   git commit -m "committed testing files"
+ 1027  git status
+ 1028  clare
+ 1029  clera
+ 1030  clear
+ 1031  git status
+ 1032  rm testing.py
+ 1033  git restore testing.py
